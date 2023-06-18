@@ -125,12 +125,12 @@
 ```
 **중간과 마지막 숫자가 들어가는데 뭔지 정말 궁금하다.**  
 EX)  
-NXJJ5TPH2(투싼 1.6 가솔린 터보 Inspiration 4WD DCT)  
--> NX(투싼) + J(자가용) + J(차량 규격: SUV) + 5(?) + T(엔진: 터보) + P(트림: Inspiration) + H(구동방식: 4WD) + 2(?)  
-CNJS4RDT3(더 뉴 아반떼 자가용 가솔린 1.6 Modern A/T)  
--> CN(더 뉴 아반떼) + J(자가용) + S(차량 규격: 세단) + 4(?) + R(엔진: 가솔린) + D(트림: Modern) + T(구동방식: 아반떼 디폴트) + 3(?)
-내 차량 모델 이름 규칙  
--> 숫자 뺀 CarTypeCode + carBodyCode + carEnginCode + carTrimCode + carDrive 마지막 글자
+NXJJ5TPH2(투싼 1.6 가솔린 터보 Inspiration 4WD DCT)   
+-> NX(투싼) + J(자가용) + J(차량 규격: SUV) + 5(?) + T(엔진: 터보) + P(트림: Inspiration) + H(구동방식: 4WD) + 2(?)   
+CNJS4RDT3(더 뉴 아반떼 자가용 가솔린 1.6 Modern A/T)   
+-> CN(더 뉴 아반떼) + J(자가용) + S(차량 규격: 세단) + 4(?) + R(엔진: 가솔린) + D(트림: Modern) + T(구동방식: 아반떼 디폴트) + 3(?)  
+내 차량 모델 이름 규칙   
+-> 숫자 뺀 CarTypeCode + carBodyCode + carEnginCode + carTrimCode + carDrive 마지막 글자  
 
 ## 2. 색상과 옵션 선택 페이지
 ### 주요 API들(모두 GET)
