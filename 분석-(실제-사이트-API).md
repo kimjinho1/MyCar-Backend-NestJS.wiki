@@ -1,8 +1,6 @@
 # 분석
-# 구분은 상세품목 취급해야되서 아래대로 하면 안됨
-# 차량 구성 id는 그냥 파라미터로 빼도 될 듯
 # 2.8, 2.11, 2.12, 2.13, 2.14 API 더 알아봐야됨 
-
+# 2.6 의 choiceOptionGroupCodes 정말 궁금  
 
 ## 1. 차량 구성 선택 페이지
 ### 주요 API들(모두 GET)  
@@ -158,7 +156,7 @@ CNJS4RDT3(더 뉴 아반떼 자가용 가솔린 1.6 Modern A/T)
 
 6. [/options/choice?](https://www.hyundai.com/kr/ko/gw/product/v1/product/options/choice/NXJJ5DDT2?saleModelCode=NXJJ5DDT2&saleSpecCode=A)  
 쿼리: 차량 구성, 구분  
-응답: 선택 가능한 상세 품목  
+응답: 선택 가능한 상세 품목, choiceOptionGroupCodes(?????)  
 
 7. [/options/tuix?](https://www.hyundai.com/kr/ko/gw/product/v1/product/options/tuix/NXJJ5DDT2?saleModelCode=NXJJ5DDT2&saleSpecCode=A&optionCode=&exteriorColorCode=B6S&interiorColorCode=I34&carAbbreviation=NX)  
 쿼리:    
