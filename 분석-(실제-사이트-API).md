@@ -20,7 +20,7 @@
 응답: 선택할 수 있는 트림들, 각 트림의 이름과 가격  
 
 ### 알게 된 것 
-차량 규격(사이즈) -> carBodyCode    
+차량 규격(사이즈) -> carBody    
 ```
 carBodyType: [
     # 아반떼
@@ -40,7 +40,7 @@ carBodyType: [
 **아반떼 -> CN12**  
 **투싼 -> NX05**  
 
-엔진 -> carEnginCode(carEngineCode 오타인듯)
+엔진 -> carEngine(carEngine 오타인듯)
 ```
 carEnginType: [
       # 아반떼
@@ -63,7 +63,7 @@ carEnginType: [
     ]
 ```   
 
-변속기 -> carMissionCode 
+변속기 -> carMission 
 **아반떼는 변속기 옵션이 안보이는데도 T가 디폴트로 설정되어있음**  
 ```
 carMissionType: [
@@ -84,7 +84,7 @@ carMissionType: [
     ]
 ```
 
-구동방식 -> carDriveCode
+구동방식 -> carDrive
 ```
 carDriveType: [
       # 투싼
@@ -97,6 +97,26 @@ carDriveType: [
         "carDriveName": "4WD",
       }
     ]
+``` 
+
+트림 -> carTrim  
+```
+      {
+        "carTrimCode": "B",
+        "carTrimName": "Smart"
+      },
+      {
+        "carTrimCode": "D",
+        "carTrimName": "Modern",
+      },
+      {
+        "carTrimCode": "C",
+        "carTrimName": "Premium",
+      },
+      {
+        "carTrimCode": "G",
+        "carTrimName": "Inspiration"
+      },
 ``` 
 
 ## 2. 색상과 옵션 선택 페이지
