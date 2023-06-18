@@ -101,7 +101,7 @@ carDriveType: [
 
 ## 2. 색상과 옵션 선택 페이지
 ### 주요 API들(모두 GET)
-1. [/car/spec-info?](https://www.hyundai.com/kr/ko/gw/product/v1/product/car/spec-info/H/NXJJ5DPT2?siteSnCode=H&saleSpecCode=N&saleModelCode=NXJJ5DPT2)   
+1. [/car/spec-info?](https://www.hyundai.com/kr/ko/gw/product/v1/product/car/spec-info/H/NXJJ5DPA2?siteSnCode=H&saleSpecCode=A&saleModelCode=NXJJ5DPT2)   
 쿼리: 차량 구성, 구분 
 응답: 차량 구성 풀네임, 외장색상, 내장색상  
 ->쿼리 기반으로 사용 가능한 색상 조합을 전부 반환하고 있다  
