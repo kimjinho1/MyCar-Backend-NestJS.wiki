@@ -6,6 +6,98 @@
 
 
 ## 1. 차량 구성 선택 페이지
+### 주요 API들(모두 GET)  
+1. [/car/car-code/info?](https://www.hyundai.com/kr/ko/gw/product/v1/product/car/car-code/info?carCode=CN12&imageSectionCode=01)  
+쿼리: 차량 모델  
+응답: 차 이름, 자동차 최저 가격  
+
+2. [/model-filters?](https://www.hyundai.com/kr/ko/gw/product/v1/product/model-filters/NX05?carCode=NX05&carPurposeCode=J&carEnginCode=D&carBodyCode=J&carMissionCode=&carDriveCode=&carInteriorSpaceCode=&carLoadCode=&carVersionCode=&siteTypeCode=H)
+쿼리: 차량 모델, 엔진  
+응답: 차 이름, 자동차 최저 가격  
+
+3. [/trims?](https://www.hyundai.com/kr/ko/gw/product/v1/product/trims?carCode=NX05&carAbbreviation=NX&carPurposeCode=J&carBodyCode=J&carEnginCode=D&carMissionCode=A,T&carDriveCode=D,T&carM5LoadCode=&carM5InteriorSpaceCode=&carVersionCode=)
+쿼리: 차량 모델, 엔진, 변속기, 구동 방식  
+응답: 선택할 수 있는 트림들, 각 트림의 이름과 가격  
+
+### 알게 된 것 
+차량 규격(사이즈) -> carBodyCode    
+```
+carBodyType: [
+    # 아반떼
+    {
+    "carBodyCode": "S",
+    "carBodyName": "세단",
+    },
+    # 투싼
+    {
+    "carBodyCode": "J",
+    "carBodyName": "SUV",
+    }
+],
+```
+
+차량 모델 -> model or carCode   
+**아반떼 -> CN12**  
+**투싼 -> NX05**  
+
+엔진 -> carEnginCode(carEngineCode 오타인듯)
+```
+carEnginType: [
+      # 아반떼
+      {
+        "carEnginCode": "R",
+        "carEnginName": "가솔린 1.6",
+      {
+        "carEnginCode": "L",
+        "carEnginName": "LPG 1.6",
+      }
+      # 투싼
+      {
+        "carEnginCode": "D",
+        "carEnginName": "디젤",
+      },
+      {
+        "carEnginCode": "T",
+        "carEnginName": "1.6 가솔린 터보",
+      }
+    ]
+```   
+
+변속기 -> carMissionCode 
+**아반떼는 변속기 옵션이 안보이는데도 T가 디폴트로 설정되어있음**  
+```
+carMissionType: [
+      # 아반떼
+      {
+        "carMissionCode": "T",
+        "carMissionName": "A/T",
+      }
+      # 투싼
+      {
+        "carMissionCode": "A,T",
+        "carMissionName": "A/T",
+      },
+      {
+        "carMissionCode": "D,H",
+        "carMissionName": "DCT",
+      }
+    ]
+```
+
+구동방식 -> carDriveCode
+```
+carDriveType: [
+      # 투싼
+      {
+        "carDriveCode": "D,T",
+        "carDriveName": "2WD",
+      },
+      {
+        "carDriveCode": "A,H",
+        "carDriveName": "4WD",
+      }
+    ]
+``` 
 
 ## 2. 색상과 옵션 선택 페이지
 ### 주요 API들(모두 GET)
@@ -67,12 +159,7 @@
 쿼리: 차량 구성, 구분, 변경 전 상세 품목, 변경후 상세 품목  
 응답: 제거해야 되거나, 추가해야 되는 옵션 목록을 반환  
 
-## 3. 구매 페이지
-
-
-
-# 알게 된 것
-## 페이지 초기화
+### 알게 된 것
 초기에 차량 모델 ID와 구분을 통해 모든 정보를 가지고 옴.  
 -> 구분이 상세품목 취급이 되므로 쿼리에 있는 구분은 필요가 없어짐.  
 1. 사용할 수 있는 내장색상과 외장색상의 모든 조합이 반환됨.  
@@ -81,6 +168,9 @@
 -> 동시에 선택 불가능한들도 다같이 온다. 단 특정 조건에 활성화 되는 품목들은 반환 X    
 3. 초기에 선택 가능한 tuix(액세서리, 퍼포먼스)가 반환됨.  
 -> 상세 품목과 마찬가지다.  
+
+## 3. 구매 페이지 
+
  
 
 
