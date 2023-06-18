@@ -176,11 +176,11 @@ CNJS4RDT3(더 뉴 아반떼 자가용 가솔린 1.6 Modern A/T)
 
 11. [/disable-option?](https://www.hyundai.com/kr/ko/gw/product/v1/product/disable-option/NXJJ5DDT2?saleModelCode=NXJJ5DDT2&saleSpecCode=A&optionCode=MN1)  
 쿼리: 차량 구성, 구분, 상세 품목  
-응답: 선택 못하게 해야 하는 상세 품목을 반환 -> 업데이트 
+응답: 선택한 옵션 때문에 선택 불가능해지는 상세 품목들을 반환 -> 업데이트 
 
-12. [/add-possible-option?](https://www.hyundai.com/kr/ko/gw/product/v1/product/add-possible-option/NXJJ5DDT2?saleModelCode=NXJJ5DDT2&saleSpecCode=A&optionCode=MN1)  
+12. [/add-possible-option?](https://www.hyundai.com/kr/ko/gw/product/v1/product/add-possible-option/CNJS4RBT3?saleModelCode=CNJS4RBT3&saleSpecCode=A&optionCode=CV1)  
 쿼리: 차량 구성, 외장색상, 내장색상, 구분  
-응답: 선택가능한 상세 품목들을 반환 -> 업데이트  
+응답: 선택한 옵션 때문에 선택 가능해지는 상세 품목들을 반환 -> 업데이트  
 
 13. [/disable-tuix?](https://www.hyundai.com/kr/ko/gw/product/v1/product/disable-tuix/NXJJ5DCT2?saleModelCode=NXJJ5DCT2&tuixCode=NX3858)  
 쿼리: 차량 구성, tuix  
