@@ -179,6 +179,8 @@ CNJS4RDT3(더 뉴 아반떼 자가용 가솔린 1.6 Modern A/T)
 응답: 선택한 옵션 때문에 선택 불가능해지는 상세 품목들을 반환 -> 업데이트 
 
 12. [/add-possible-option?](https://www.hyundai.com/kr/ko/gw/product/v1/product/add-possible-option/CNJS4RBT3?saleModelCode=CNJS4RBT3&saleSpecCode=A&optionCode=CV1)  
+[이거는 왤까... 세이지그린](https://www.hyundai.com/kr/ko/gw/product/v1/product/add-possible-option/CNJS4RDT3?saleModelCode=CNJS4RDT3&saleSpecCode=B&optionCode=SGI)  
+1번째 것은 내가 생각한대로인데, 2번째 것은 이해가 잘 안된다. 무슨 목적인지 모르겠다.  
 쿼리: 차량 구성, 외장색상, 내장색상, 구분  
 응답: 선택한 옵션 때문에 선택 가능해지는 상세 품목들을 반환 -> 업데이트  
 
