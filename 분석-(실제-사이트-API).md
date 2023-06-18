@@ -22,102 +22,116 @@
 ### 알게 된 것 
 차량 규격(사이즈) -> carBody    
 ```
-carBodyType: [
-    # 아반떼
-    {
-    "carBodyCode": "S",
-    "carBodyName": "세단",
-    },
-    # 투싼
-    {
-    "carBodyCode": "J",
-    "carBodyName": "SUV",
-    }
-],
+# 아반떼
+{
+  "carBodyCode": "S",
+  "carBodyName": "세단",
+},
+# 투싼
+{
+  "carBodyCode": "J",
+  "carBodyName": "SUV",
+}
 ```
 
-차량 모델 -> model or carCode   
-**아반떼 -> CN12**  
-**투싼 -> NX05**  
+차량 모델 -> CarType   
+```
+{
+  "carTypeCode": "CN12",
+  "carTypeName": "더 뉴 아반떼",
+},
+{
+  "carTypeCode": "NX05",
+  "carTypeName": "투싼",
+},
+```
+
 
 엔진 -> carEngine(carEngine 오타인듯)
 ```
-carEnginType: [
-      # 아반떼
-      {
-        "carEnginCode": "R",
-        "carEnginName": "가솔린 1.6",
-      {
-        "carEnginCode": "L",
-        "carEnginName": "LPG 1.6",
-      }
-      # 투싼
-      {
-        "carEnginCode": "D",
-        "carEnginName": "디젤",
-      },
-      {
-        "carEnginCode": "T",
-        "carEnginName": "1.6 가솔린 터보",
-      }
-    ]
+# 아반떼
+{
+  "carEnginCode": "R",
+  "carEnginName": "자가용 가솔린 1.6",
+{
+  "carEnginCode": "L",
+  "carEnginName": "자가용 LPG 1.6",
+}
+# 투싼
+{
+  "carEnginCode": "D",
+  "carEnginName": "디젤",
+},
+{
+  "carEnginCode": "T",
+  "carEnginName": "1.6 가솔린 터보",
+}
 ```   
 
 변속기 -> carMission 
 **아반떼는 변속기 옵션이 안보이는데도 T가 디폴트로 설정되어있음**  
 ```
-carMissionType: [
-      # 아반떼
-      {
-        "carMissionCode": "T",
-        "carMissionName": "A/T",
-      }
-      # 투싼
-      {
-        "carMissionCode": "A,T",
-        "carMissionName": "A/T",
-      },
-      {
-        "carMissionCode": "D,H",
-        "carMissionName": "DCT",
-      }
-    ]
+# 아반떼
+{
+  "carMissionCode": "T",
+  "carMissionName": "A/T",
+}
+# 투싼
+{
+  "carMissionCode": "A,T",
+  "carMissionName": "A/T",
+},
+{
+  "carMissionCode": "D,H",
+  "carMissionName": "DCT",
+}
 ```
 
 구동방식 -> carDrive
 ```
-carDriveType: [
-      # 투싼
-      {
-        "carDriveCode": "D,T",
-        "carDriveName": "2WD",
-      },
-      {
-        "carDriveCode": "A,H",
-        "carDriveName": "4WD",
-      }
-    ]
+# 투싼
+{
+  "carDriveCode": "D,T",
+  "carDriveName": "2WD",
+},
+{
+  "carDriveCode": "A,H",
+  "carDriveName": "4WD",
+}
 ``` 
 
 트림 -> carTrim  
 ```
-      {
-        "carTrimCode": "B",
-        "carTrimName": "Smart"
-      },
-      {
-        "carTrimCode": "D",
-        "carTrimName": "Modern",
-      },
-      {
-        "carTrimCode": "C",
-        "carTrimName": "Premium",
-      },
-      {
-        "carTrimCode": "G",
-        "carTrimName": "Inspiration"
-      },
+{
+  "carTrimCode": "B",
+  "carTrimName": "Smart"
+},
+{
+  "carTrimCode": "D",
+  "carTrimName": "Modern",
+},
+{
+  "carTrimCode": "C",
+  "carTrimName": "Premium",
+},
+{
+  "carTrimCode": "P",
+  "carTrimName": "Inspiration"
+},
 ``` 
+
+차량 모델 -> CarModel 
+```
+  "carModelCode": 숫자 뺀 CarTypeCode + J + carBodyCode + carEnginCode + carTrimCode + carDrive 마지막 글자
+```
+**중간과 마지막 숫자가 들어가는데 뭔지 정말 궁금하다.**  
+EX)  
+NXJJ5TPH2(투싼 1.6 가솔린 터보 Inspiration 4WD DCT)  
+-> NX(투싼) + J(자가용) + J(차량 규격: SUV) + 5(?) + T(엔진: 터보) + P(트림: Inspiration) + H(구동방식: 4WD) + 2(?)  
+CNJS4RDT3(더 뉴 아반떼 자가용 가솔린 1.6 Modern A/T)  
+-> CN(더 뉴 아반떼) + J(자가용) + S(차량 규격: 세단) + 4(?) + R(엔진: 가솔린) + D(트림: Modern) + T(구동방식: 아반떼 디폴트) + 3(?)
+내 차량 모델 이름 규칙  
+-> 숫자 뺀 CarTypeCode + carBodyCode + carEnginCode + carTrimCode + carDrive 마지막 글자
 
 ## 2. 색상과 옵션 선택 페이지
 ### 주요 API들(모두 GET)
