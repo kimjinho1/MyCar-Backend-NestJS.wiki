@@ -189,6 +189,7 @@ CNJS4RDT3(더 뉴 아반떼 자가용 가솔린 1.6 Modern A/T)
 응답: 비활성화되어야 하는 tuix 목록 반환  
 
 14. [/option/del?](https://www.hyundai.com/kr/ko/gw/product/v1/product/option/del/NXJJ5DDT2?saleModelCode=NXJJ5DDT2&saleSpecCode=A&afterOption=HEC&beforOption=MN1)  
+[위에랑 이거랑 좀 다른데... 좀 더 봐야 알 듯](https://www.hyundai.com/kr/ko/gw/product/v1/product/option/del/CNJS4RBT3?saleModelCode=CNJS4RBT3&saleSpecCode=A&afterOption=IFN&beforOption=)  
 쿼리: 차량 구성, 구분, 변경 전 상세 품목, 변경후 상세 품목  
 응답: 제거해야 되거나, 추가해야 되는 옵션 목록을 반환  
 
