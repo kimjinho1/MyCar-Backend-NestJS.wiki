@@ -14,6 +14,13 @@ datasource db {
   provider = "mysql"
   url      = env("DATABASE_URL")
 }
+
+# 스키마 작성 예시
+model User {
+  id    Int     @default(autoincrement()) @id
+  email String  @unique
+  name  String?
+}
 ```
 
 ## .env
