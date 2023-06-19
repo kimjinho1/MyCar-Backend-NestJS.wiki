@@ -2,7 +2,12 @@
 # 2.8, 2.11, 2.12, 2.13, 2.14 API 더 알아봐야됨 
 # 2.6 의 choiceOptionGroupCodes 정말 궁금  
 
-## 1. 차량 구성 선택 페이지
+## 1. 차종 선택 페이지
+### 주요 API들(모두 GET)  
+1. [/menus](https://www.hyundai.com/kr/ko/gw/common/v1/common/gnb/menus/M?siteType=H&imageSectionCode=01)  
+응답: 모든 차 종류  
+
+## 2. 차량 구성 선택 페이지
 ### 주요 API들(모두 GET)  
 1. [/car/car-code/info?](https://www.hyundai.com/kr/ko/gw/product/v1/product/car/car-code/info?carCode=CN12&imageSectionCode=01)  
 쿼리: 차량 모델  
@@ -130,7 +135,7 @@ CNJS4RDT3(더 뉴 아반떼 자가용 가솔린 1.6 Modern A/T)
 내 차량 모델 이름 규칙   
 -> 숫자 뺀 CarTypeCode + carBodyCode + carEnginCode + carTrimCode + carDrive 마지막 글자  
 
-## 2. 색상과 옵션 선택 페이지
+## 3. 색상과 옵션 선택 페이지
 ### 주요 API들(모두 GET)
 1. [/car/spec-info?](https://www.hyundai.com/kr/ko/gw/product/v1/product/car/spec-info/H/NXJJ5DPA2?siteSnCode=H&saleSpecCode=A&saleModelCode=NXJJ5DPT2)   
 쿼리: 차량 구성 
