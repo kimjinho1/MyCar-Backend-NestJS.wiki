@@ -17,5 +17,6 @@
 
 ## 백엔드
 - [Prisma 설정](Prisma-설정)
+- [Prisma 성능 최적화](Prisma-성능-최적화)
 
 ## 프론트엔드
