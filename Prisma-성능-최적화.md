@@ -8,7 +8,8 @@ const prisma = new PrismaClient({
 ```
 
 ### 2. N+1 쿼리 문제 방지
-include, select 옵션을 사용함으로써 해결 가능 
+include, select 옵션을 사용함으로써 해결 가능  
+EX) include를 사용하여 user 테이블과 post 테이블을 조인하여 사용자와 그들의 게시물을 한 번의 쿼리로 가져올 수 있다. 
 ```
 const usersWithPosts = await prisma.user.findMany({
   include: {
@@ -29,7 +30,7 @@ const result = await prisma.$queryRaw`SELECT * FROM User WHERE email = ${email}`
 ### 5. 데이터베이스 최적화(인덱스 추가)  
 인덱스는 저장 공간을 차지하고, 데이터가 추가, 수정, 삭제될 때마다 업데이트 해야 하기에 유지 비용이 발생한다.  
 그렇기에 인덱스를 적용하는 필드가 상당히 중요하다.  
-알아본 바로는 아래와 같은 순서로 인덱스를 적용하면 좋을 것 같다.
+아래와 같은 기준으로 필드에 인덱스를 적용하면 좋을 것 같다.
 **1. 번번하게 조회되는 필드**  
 EX) 이메일로 로그인 정보를 자주 조회하는 경우 email 필드에 인덱스를 생성한다
 **2. 고유성이 높은 필드**  
