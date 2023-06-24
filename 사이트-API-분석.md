@@ -153,7 +153,7 @@ CNJS4RDT3(더 뉴 아반떼 자가용 가솔린 1.6 Modern A/T)
 쿼리: 차량 모델, 차량 구성, 이전 내장색상, 이전 외장색상, 변경할 내장색상, 변경할 외장색상   
 응답: 수정될 내장색상, 외장색상, 트림 정보 목록들(before, after)  
 
-5. [/car/check/spec-code](https://www.hyundai.com/kr/ko/gw/product/v1/product/car/check/spec-code?saleModelCode=NXJJ5DPT2&interiorColorCode=I37&exteriorColorCode=TW3&carSpecCode=N)  
+5. [/car/check/spec-code?](https://www.hyundai.com/kr/ko/gw/product/v1/product/car/check/spec-code?saleModelCode=NXJJ5DPT2&interiorColorCode=I37&exteriorColorCode=TW3&carSpecCode=N)  
 쿼리: 구분, 외장색상, 내장색상  
 응답: 가능한 조합인지에 대한 YES, NO  
 
@@ -173,25 +173,21 @@ CNJS4RDT3(더 뉴 아반떼 자가용 가솔린 1.6 Modern A/T)
 쿼리: 차량 구성, 상세 품목, 구분  
 응답: 결과물이 보이는 경우가 없음. 프로젝트 내에서는 사용 안해도 될 듯  
 
-10. [/check/spec-code?](https://www.hyundai.com/kr/ko/gw/product/v1/product/car/check/spec-code?saleModelCode=NXJJ5DDT2&interiorColorCode=&exteriorColorCode=B6S&carSpecCode=A)  
-쿼리: 차량 구성, 외장색상, 내장색상, 구분  
-응답: 가능한 조합인지를 확인해주는 듯 ->  YES, NO  
-
-11. [/disable-option?](https://www.hyundai.com/kr/ko/gw/product/v1/product/disable-option/NXJJ5DDT2?saleModelCode=NXJJ5DDT2&saleSpecCode=A&optionCode=MN1)  
+10. [/disable-option?](https://www.hyundai.com/kr/ko/gw/product/v1/product/disable-option/NXJJ5DDT2?saleModelCode=NXJJ5DDT2&saleSpecCode=A&optionCode=MN1)  
 쿼리: 차량 구성, 구분, 상세 품목  
 응답: 선택한 옵션 때문에 선택 불가능해지는 상세 품목들을 반환 -> 업데이트 
 
-12. [/add-possible-option?](https://www.hyundai.com/kr/ko/gw/product/v1/product/add-possible-option/CNJS4RBT3?saleModelCode=CNJS4RBT3&saleSpecCode=A&optionCode=CV1)  
+11. [/add-possible-option?](https://www.hyundai.com/kr/ko/gw/product/v1/product/add-possible-option/CNJS4RBT3?saleModelCode=CNJS4RBT3&saleSpecCode=A&optionCode=CV1)  
 [이거는 왤까... 세이지그린](https://www.hyundai.com/kr/ko/gw/product/v1/product/add-possible-option/CNJS4RDT3?saleModelCode=CNJS4RDT3&saleSpecCode=B&optionCode=SGI)  
 1번째 것은 내가 생각한대로인데, 2번째 것은 이해가 잘 안된다. 무슨 목적인지 모르겠다.  
 쿼리: 차량 구성, 외장색상, 내장색상, 구분  
 응답: 선택한 옵션 때문에 선택 가능해지는 상세 품목들을 반환 -> 업데이트  
 
-13. [/disable-tuix?](https://www.hyundai.com/kr/ko/gw/product/v1/product/disable-tuix/NXJJ5DCT2?saleModelCode=NXJJ5DCT2&tuixCode=NX3858)  
+12. [/disable-tuix?](https://www.hyundai.com/kr/ko/gw/product/v1/product/disable-tuix/NXJJ5DCT2?saleModelCode=NXJJ5DCT2&tuixCode=NX3858)  
 쿼리: 차량 구성, tuix  
 응답: 비활성화되어야 하는 tuix 목록 반환  
 
-14. [/option/del?](https://www.hyundai.com/kr/ko/gw/product/v1/product/option/del/NXJJ5DDT2?saleModelCode=NXJJ5DDT2&saleSpecCode=A&afterOption=HEC&beforOption=MN1)  
+13. [/option/del?](https://www.hyundai.com/kr/ko/gw/product/v1/product/option/del/NXJJ5DDT2?saleModelCode=NXJJ5DDT2&saleSpecCode=A&afterOption=HEC&beforOption=MN1)  
 [위에랑 이거랑 좀 다른데... 좀 더 봐야 알 듯](https://www.hyundai.com/kr/ko/gw/product/v1/product/option/del/CNJS4RBT3?saleModelCode=CNJS4RBT3&saleSpecCode=A&afterOption=IFN&beforOption=)  
 쿼리: 차량 구성, 구분, 변경 전 상세 품목, 변경후 상세 품목  
 응답: 제거해야 되거나, 추가해야 되는 옵션 목록을 반환  
