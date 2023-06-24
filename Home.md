@@ -11,7 +11,3 @@
 선정 이유:  
 웹의 규모가 크지 않고, 페이지가 동적으로 수정되어야 하는 싱글 페이지 애플리케이션을 개발해야 하므로 React가 Next.js보다 개발 속도와 적합성 측면에서 더 우수하다고 판단했습니다. Tailwind CSS는 강력한 반응형 그리드 시스템을 내장하고 있어 빠르게 그리드 레이아웃을 구현할 수 있기 때문에 견적 내기 사이트에 적합하다고 생각했고, 또한 한 번 사용해보고 싶은 기술이기도 했습니다.  
 
-### ERD 설계
-[주소](https://www.erdcloud.com/d/RbkvRyGmnaKiR9Zcj)  
-<img width="1838" alt="image" src="https://github.com/kimjinho1/A/assets/29765855/8f9c3bd1-96af-405f-9a1e-28aae19fa05c">
-
