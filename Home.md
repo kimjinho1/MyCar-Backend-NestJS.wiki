@@ -3,8 +3,8 @@
 **주제: [현대닷컴 견적내기](https://www.hyundai.com/kr/ko/e/)를 모방한 내차만들기 웹사이트 개발**
 
 ## 코드 링크
-[백엔드]([https://github.com/kimjinho1/A](https://github.com/kimjinho1/A/wiki/%EB%8D%94-%EB%89%B4-%EC%95%84%EB%B0%98%EB%96%BC-%EB%B6%84%EC%84%9D-v1)  
-[프론트엔드]([https://github.com/kimjinho1/B](https://github.com/kimjinho1/A/wiki/%EB%8D%94-%EB%89%B4-%EC%95%84%EB%B0%98%EB%96%BC-%EB%B6%84%EC%84%9D-v1)  
+[백엔드](https://github.com/kimjinho1/A)  
+[프론트엔드](https://github.com/kimjinho1/B)  
 
 ## 기술 스택
 - 백엔드: Nestjs, Prisma로 우선 개발 후, 가능하다면 Spring Boot, JPA or Mybatis로 마이그레이션  
