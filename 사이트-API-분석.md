@@ -8,16 +8,16 @@
 ## 2. 차량 구성 선택 페이지
 ### 주요 API들(모두 GET)  
 1. [/car/car-code/info?](https://www.hyundai.com/kr/ko/gw/product/v1/product/car/car-code/info?carCode=CN12&imageSectionCode=01)  
-쿼리: 차량 모델  
+쿼리: 차량 코드  
 응답: 차 이름, 자동차 최저 가격  
 
 2. [/model-filters?](https://www.hyundai.com/kr/ko/gw/product/v1/product/model-filters/NX05?carCode=NX05&carPurposeCode=J&carEnginCode=D&carBodyCode=J&carMissionCode=&carDriveCode=&carInteriorSpaceCode=&carLoadCode=&carVersionCode=&siteTypeCode=H)  
-쿼리: 차량 모델, 엔진  
-응답: 차 이름, 자동차 최저 가격  
+쿼리: 차량 코드  
+응답: 선택할 수 있는 엔진, 변속기, 구동방식들  
 
 3. [/trims?](https://www.hyundai.com/kr/ko/gw/product/v1/product/trims?carCode=NX05&carAbbreviation=NX&carPurposeCode=J&carBodyCode=J&carEnginCode=D&carMissionCode=A,T&carDriveCode=D,T&carM5LoadCode=&carM5InteriorSpaceCode=&carVersionCode=)  
-쿼리: 차량 모델, 엔진, 변속기, 구동 방식  
-응답: 선택할 수 있는 트림들, 각 트림의 이름과 가격  
+쿼리: 차량 코드  
+응답: 선택할 수 있는 트림들의 정보(이름, 가격)  
 
 ### 알게 된 것 
 차량 규격(사이즈) -> carBody    
