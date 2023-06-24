@@ -15,7 +15,3 @@
 [주소](https://www.erdcloud.com/d/RbkvRyGmnaKiR9Zcj)  
 <img width="1838" alt="image" src="https://github.com/kimjinho1/A/assets/29765855/8f9c3bd1-96af-405f-9a1e-28aae19fa05c">
 
-### 와이어프레임
-
-### API 문서
-
