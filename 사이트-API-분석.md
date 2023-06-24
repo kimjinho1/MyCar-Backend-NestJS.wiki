@@ -136,7 +136,7 @@ CNJS4RDT3(더 뉴 아반떼 자가용 가솔린 1.6 Modern A/T)
 ## 3. 색상과 옵션 선택 페이지
 ### 주요 API들(모두 GET)
 1. [/car/spec-info?](https://www.hyundai.com/kr/ko/gw/product/v1/product/car/spec-info/H/NXJJ5DPA2?siteSnCode=H&saleSpecCode=A&saleModelCode=NXJJ5DPT2)   
-쿼리: 차량 구성 
+쿼리: 차량 구성  
 응답: 차량 구성 풀네임, 외장색상, 내장색상  
 ->쿼리 기반으로 사용 가능한 색상 조합을 전부 반환하고 있다  
 
