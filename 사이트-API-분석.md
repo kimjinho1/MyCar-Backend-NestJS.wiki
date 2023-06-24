@@ -122,9 +122,8 @@
 
 차량 모델 -> CarModel 
 ```
-  "carModelCode": 숫자 뺀 CarTypeCode + J + carBodyCode + carEnginCode + carTrimCode + carDrive 마지막 글자
+  "carModelCode": 숫자 뺀 CarTypeCode + J + carBodyCode + carEnginCode + carTrimCode + carMission 마지막 글자
 ```
-**중간과 마지막 숫자가 들어가는데 뭔지 정말 궁금하다.**  
 EX)  
 NXJJ5TPH2(투싼 1.6 가솔린 터보 Inspiration 4WD DCT)   
 -> NX(투싼) + J(자가용) + J(차량 규격: SUV) + 5(?) + T(엔진: 터보) + P(트림: Inspiration) + H(구동방식: 4WD) + 2(?)   
